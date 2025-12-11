@@ -1,0 +1,130 @@
+.leaderboard-page {
+  min-height: calc(100vh - 70px);
+  background: linear-gradient(135deg, #0f0f1e 0%, #1a1a2e 100%);
+  padding: 2rem;
+}
+
+.leaderboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.leaderboard-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.leaderboard-header h1 {
+  color: #f39c12;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.leaderboard-header p {
+  color: #bdc3c7;
+  font-size: 1.2rem;
+}
+
+.loading, .no-data {
+  text-align: center;
+  color: #bdc3c7;
+  padding: 4rem 2rem;
+  font-size: 1.2rem;
+}
+
+.no-data p {
+  margin: 0.5rem 0;
+}
+
+.leaderboard-table {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(243, 156, 18, 0.3);
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.table-header {
+  display: grid;
+  grid-template-columns: 80px 1fr 150px 120px 100px 120px;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: rgba(243, 156, 18, 0.2);
+  color: #f39c12;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: 80px 1fr 150px 120px 100px 120px;
+  gap: 1rem;
+  padding: 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ecf0f1;
+  align-items: center;
+  transition: all 0.3s;
+}
+
+.table-row:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+.top-three {
+  background: rgba(243, 156, 18, 0.05);
+}
+
+.current-user {
+  background: rgba(52, 152, 219, 0.15);
+  border: 2px solid rgba(52, 152, 219, 0.4);
+  margin: 0 -2px;
+}
+
+.rank-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rank-icon {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.player-name {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.you-badge {
+  background: #3498db;
+  color: white;
+  padding: 0.25rem 0.5rem;
+  border-radius: 5px;
+  font-size: 0.75rem;
+  margin-left: 0.5rem;
+}
+
+.score-value {
+  color: #27ae60;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .table-header, .table-row {
+    grid-template-columns: 60px 1fr 100px;
+    gap: 0.5rem;
+    padding: 1rem;
+  }
+
+  .col-floor, .col-bosses, .col-enemies {
+    display: none;
+  }
+}
